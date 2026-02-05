@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Now</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+
+  </head>
+  <body>
+    <div class="container py-4">
+      <!-- Header -->
+      <header class="d-flex justify-content-between align-items-center mb-5">
+        <div class="d-flex align-items-center gap-3">
+          <div class="logo-icon">
+            <i class="bi bi-sun-fill text-white fs-4"></i>
+          </div>
+          <span class="fs-4 fw-semibold">Weather Now</span>
+        </div>
+        <button class="btn units-btn d-flex align-items-center gap-2">
+          <i class="bi bi-gear-fill"></i>
+          <span>Units</span>
+          <i class="bi bi-chevron-down"></i>
+        </button>
+      </header>
+
+      <!-- Main Title -->
+      <h1 class="main-title text-center mb-5">How's the sky looking today?</h1>
+
+      <!-- Search Bar -->
+      <div class="row justify-content-center mb-5">
+        <div class="col-lg-8">
+          <div class="d-flex gap-3">
+            <div class="search-input-wrapper flex-grow-1">
+              <i class="bi bi-search search-icon"></i>
+              <input type="text" class="form-control search-input"
+                placeholder="Search for a place...">
+            </div>
+            <button class="btn btn-primary search-btn">Search</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Content Grid -->
+      <div class="row g-3 mb-4">
+        <!-- Current Weather -->
+        <div class="col-lg-8">
+          <div class="card current-weather-card">
+            <div class="weather-particle particle-1"></div>
+            <div class="weather-particle particle-2"></div>
+            <div class="weather-particle particle-3"></div>
+
+            <div class="weather-location">Berlin, Germany</div>
+            <div class="weather-date mb-4">Tuesday, Aug 5, 2025</div>
+
+            <div class="d-flex align-items-center justify-content-center gap-4">
+              <i class="bi bi-sun-fill weather-icon-large"></i>
+              <div class="temperature-display">20°</div>
+            </div>
+          </div>
+          <!-- Weather Details -->
+          <div class="row g-3 mb-4 mt-4">
+            <div class="col-6 col-md-3">
+              <div class="detail-card">
+                <div class="detail-label mb-3">Feels Like</div>
+                <div class="detail-value">18°</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="detail-card">
+                <div class="detail-label mb-3">Humidity</div>
+                <div class="detail-value">46%</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="detail-card">
+                <div class="detail-label mb-3">Wind</div>
+                <div class="detail-value">14 km/h</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="detail-card">
+                <div class="detail-label mb-3">Precipitation</div>
+                <div class="detail-value">0 mm</div>
+              </div>
+            </div>
+          </div>
+
+             <!-- Daily Forecast -->
+      <div class="mb-4">
+        <h3 class="h5 fw-semibold mb-4">Daily forecast</h3>
+        <div class="row g-3">
+          <div class="col-6 col-md-4 col-lg">
+            <div class="daily-item">
+              <div class="day-name mb-3">Tue</div>
+              <i class="bi bi-cloud-rain-fill day-icon"></i>
+              <div class="d-flex justify-content-center gap-2 mt-3">
+                <span class="fw-semibold">20°</span>
+                <span class="temp-low">14°</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg">
+            <div class="daily-item">
+              <div class="day-name mb-3">Wed</div>
+              <i class="bi bi-cloud-rain-fill day-icon"></i>
+              <div class="d-flex justify-content-center gap-2 mt-3">
+                <span class="fw-semibold">21°</span>
+                <span class="temp-low">15°</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg">
+            <div class="daily-item">
+              <div class="day-name mb-3">Thu</div>
+              <i class="bi bi-sun-fill day-icon"></i>
+              <div class="d-flex justify-content-center gap-2 mt-3">
+                <span class="fw-semibold">24°</span>
+                <span class="temp-low">14°</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg">
+            <div class="daily-item">
+              <div class="day-name mb-3">Fri</div>
+              <i class="bi bi-cloud-sun-fill day-icon"></i>
+              <div class="d-flex justify-content-center gap-2 mt-3">
+                <span class="fw-semibold">25°</span>
+                <span class="temp-low">13°</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg">
+            <div class="daily-item">
+              <div class="day-name mb-3">Sat</div>
+              <i class="bi bi-cloud-lightning-rain-fill day-icon"></i>
+              <div class="d-flex justify-content-center gap-2 mt-3">
+                <span class="fw-semibold">21°</span>
+                <span class="temp-low">15°</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg">
+            <div class="daily-item">
+              <div class="day-name mb-3">Sun</div>
+              <i class="bi bi-cloud-fill day-icon"></i>
+              <div class="d-flex justify-content-center gap-2 mt-3">
+                <span class="fw-semibold">25°</span>
+                <span class="temp-low">16°</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg">
+            <div class="daily-item">
+              <div class="day-name mb-3">Mon</div>
+              <i class="bi bi-water day-icon"></i>
+              <div class="d-flex justify-content-center gap-2 mt-3">
+                <span class="fw-semibold">24°</span>
+                <span class="temp-low">15°</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+        </div>
+
+        <!-- Hourly Forecast -->
+        <div class="col-lg-4">
+          <div class="card hourly-forecast-card">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+              <h3 class="h5 fw-semibold mb-0">Hourly forecast</h3>
+              <select class="form-select day-selector w-auto">
+                <option>Tuesday</option>
+              </select>
+            </div>
+
+            <div class="d-flex flex-column gap-3">
+              <div
+                class="hourly-item d-flex justify-content-between align-items-center">
+                <div class="d-flex align-items-center gap-3">
+                  <i class="bi bi-cloud-fill fs-4"></i>
+                  <span>3 PM</span>
+                </div>
+                <span class="fw-semibold">20°</span>
+              </div>
+              <div
+                class="hourly-item d-flex justify-content-between align-items-center">
+                <div class="d-flex align-items-center gap-3">
+                  <i class="bi bi-cloud-sun-fill fs-4"></i>
+                  <span>4 PM</span>
+                </div>
+                <span class="fw-semibold">20°</span>
+              </div>
+              <div
+                class="hourly-item d-flex justify-content-between align-items-center">
+                <div class="d-flex align-items-center gap-3">
+                  <i class="bi bi-sun-fill fs-4"></i>
+                  <span>5 PM</span>
+                </div>
+                <span class="fw-semibold">20°</span>
+              </div>
+              <div
+                class="hourly-item d-flex justify-content-between align-items-center">
+                <div class="d-flex align-items-center gap-3">
+                  <i class="bi bi-cloud-fill fs-4"></i>
+                  <span>6 PM</span>
+                </div>
+                <span class="fw-semibold">19°</span>
+              </div>
+              <div
+                class="hourly-item d-flex justify-content-between align-items-center">
+                <div class="d-flex align-items-center gap-3">
+                  <i class="bi bi-cloud-fill fs-4"></i>
+                  <span>7 PM</span>
+                </div>
+                <span class="fw-semibold">18°</span>
+              </div>
+              <div
+                class="hourly-item d-flex justify-content-between align-items-center">
+                <div class="d-flex align-items-center gap-3">
+                  <i class="bi bi-cloud-fog-fill fs-4"></i>
+                  <span>8 PM</span>
+                </div>
+                <span class="fw-semibold">18°</span>
+              </div>
+              <div
+                class="hourly-item d-flex justify-content-between align-items-center">
+                <div class="d-flex align-items-center gap-3">
+                  <i class="bi bi-cloud-fill fs-4"></i>
+                  <span>9 PM</span>
+                </div>
+                <span class="fw-semibold">17°</span>
+              </div>
+              <div
+                class="hourly-item d-flex justify-content-between align-items-center">
+                <div class="d-flex align-items-center gap-3">
+                  <i class="bi bi-cloud-fill fs-4"></i>
+                  <span>10 PM</span>
+                </div>
+                <span class="fw-semibold">17°</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,250 @@
+ :root {
+            --primary-gradient: linear-gradient(135deg, #5b6ef5 0%, #7b5ef5 100%);
+            --bg-gradient: linear-gradient(180deg, #0a1628 0%, #1a2842 100%);
+            --card-bg: rgba(255, 255, 255, 0.05);
+            --card-border: rgba(255, 255, 255, 0.1);
+        }
+
+        body {
+            background: var(--bg-gradient);
+            color: white !important;
+            min-height: 100vh;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6, p, span, a, i, .bi {
+            color: white !important;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #ff9500 0%, #ff6b00 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .units-btn {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            color: white;
+            border-radius: 8px;
+            padding: 10px 20px;
+        }
+
+        .units-btn:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: var(--card-border);
+            color: white;
+        }
+
+        .main-title {
+            font-size: 3.5rem;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        .search-input-wrapper {
+            position: relative;
+        }
+
+        .search-input {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            color: white;
+            padding: 16px 20px 16px 50px;
+            border-radius: 12px;
+        }
+
+        .search-input::placeholder {
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .search-input:focus {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.2);
+            color: white;
+            box-shadow: none;
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: white;
+            opacity: 0.8;
+            pointer-events: none;
+        }
+
+        .search-btn {
+            background: #5b6ef5;
+            border: none;
+            padding: 16px 32px;
+            border-radius: 12px;
+            font-weight: 600;
+        }
+
+        .search-btn:hover {
+            background: #4a5dd4;
+        }
+
+        .current-weather-card {
+            background: var(--primary-gradient);
+            border-radius: 24px;
+            padding: 40px;
+            position: relative;
+            overflow: hidden;
+            border: none;
+        }
+
+        .weather-particle {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.2;
+        }
+
+        .particle-1 {
+            width: 8px;
+            height: 8px;
+            background: #ff9500;
+            top: 15%;
+            left: 10%;
+        }
+
+        .particle-2 {
+            width: 12px;
+            height: 12px;
+            background: #ff6b00;
+            top: 45%;
+            left: 5%;
+        }
+
+        .particle-3 {
+            width: 6px;
+            height: 6px;
+            background: #ffb800;
+            bottom: 25%;
+            left: 15%;
+        }
+
+        .weather-location {
+            font-size: 2rem;
+            font-weight: 700;
+            color: white;
+        }
+
+        .weather-date {
+            opacity: 0.8;
+            color: white;
+        }
+
+        .temperature-display {
+            font-size: 7.5rem;
+            font-weight: 700;
+            line-height: 1;
+            color: white;
+
+        }
+
+        .weather-icon-large {
+            font-size: 7.5rem;
+        }
+
+        .hourly-forecast-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 24px;
+            padding: 30px;
+        }
+
+        .day-selector {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid var(--card-border);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 8px;
+        }
+
+        .day-selector option {
+            background: #1a2842;
+            color: white;
+        }
+
+        .day-selector:focus {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: var(--card-border);
+            color: white;
+            box-shadow: none;
+        }
+
+        .hourly-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 16px;
+            border-radius: 12px;
+        }
+
+        .detail-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 24px;
+        }
+
+        .detail-label {
+            font-size: 0.875rem;
+            opacity: 0.7;
+        }
+
+        .detail-value {
+            font-weight: 700;
+            font-size: 29px;
+        }
+
+        .daily-item {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .day-name {
+            font-size: 0.875rem;
+            opacity: 0.8;
+        }
+
+        .day-icon {
+            font-size: 3rem;
+            margin: 12px 0;
+        }
+
+        .temp-low {
+            opacity: 0.6;
+        }
+
+        /* Ensure all text and icons are white */
+        .text-white, i, .bi {
+            color: white !important;
+        }
+
+        .hourly-item i,
+        .daily-item i {
+            color: white !important;
+        }
+
+        @media (max-width: 768px) {
+            .main-title {
+                font-size: 2.25rem;
+            }
+
+            .temperature-display {
+                font-size: 5rem;
+            }
+
+            .weather-icon-large {
+                font-size: 5rem;
+            }
+        }
+  
